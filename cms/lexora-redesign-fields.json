@@ -1,0 +1,14 @@
+{
+  "description": "Conceito de sociedade de advogados com fotografia de arquitetura, áreas de prática detalhadas e contacto integrado.",
+  "lead": "Uma presença institucional para a advocacia empresarial.",
+  "challenge": "Aproximar o protótipo da estrutura e da credibilidade visual dos sites de advocacia, sem inventar equipa, prémios ou resultados.",
+  "approach": "A pesquisa de cinco sociedades portuguesas orientou a navegação, a apresentação da sociedade e os serviços. Cada área abre uma ficha e permite iniciar o contacto com o assunto selecionado.",
+  "design": "Azul ardósia, branco quente e bronze discreto. Fotografia de arquitetura original, títulos serifados e ícones lineares.",
+  "validation": "Verificámos os percursos das áreas para o contacto, as fichas por teclado, o menu móvel e o formulário demonstrativo em desktop e telemóvel.",
+  "outcome": "Um website conceptual com apresentação da sociedade, fichas de áreas, método de trabalho e contacto. Fotografia gerada e sociedade fictícia.",
+  "steps": [
+    "Pesquisa de referências",
+    "Arquitetura de informação",
+    "Design e interação"
+  ]
+}

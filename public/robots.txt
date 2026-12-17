@@ -1,0 +1,34 @@
+# V.GRAPHIKS — Graphic Design Studio & AI Consulting (Lisbon, Portugal)
+# Search engines and AI answer engines (GEO) are explicitly permitted to index public pages.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://vgraphiks.pt/sitemap.xml

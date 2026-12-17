@@ -1,0 +1,16 @@
+{
+  "name": "V.GRAPHIKS — Design Studio & AI Consulting",
+  "short_name": "V.GRAPHIKS",
+  "description": "Graphic Design, Branding, Web Design, and AI Consulting Studio in Lisbon, Portugal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfaf1",
+  "theme_color": "#fcfaf1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
