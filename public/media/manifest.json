@@ -1,0 +1,277 @@
+{
+  "/projects/bosque/architecture-lossless.webp": {
+    "src": "/media/forest-clearing-1536.webp",
+    "srcset": "/media/forest-clearing-480.webp 480w, /media/forest-clearing-960.webp 960w, /media/forest-clearing-1440.webp 1440w, /media/forest-clearing-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forest-clearing-480.webp",
+        "bytes": 75438
+      },
+      {
+        "width": 960,
+        "url": "/media/forest-clearing-960.webp",
+        "bytes": 296706
+      },
+      {
+        "width": 1440,
+        "url": "/media/forest-clearing-1440.webp",
+        "bytes": 632272
+      },
+      {
+        "width": 1536,
+        "url": "/media/forest-clearing-1536.webp",
+        "bytes": 725094
+      }
+    ],
+    "sourceBytes": 2242332
+  },
+  "/projects/forest/root-house.webp": {
+    "src": "/media/forest-root-1086.webp",
+    "srcset": "/media/forest-root-480.webp 480w, /media/forest-root-960.webp 960w, /media/forest-root-1086.webp 1086w",
+    "width": 1086,
+    "height": 1448,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forest-root-480.webp",
+        "bytes": 159864
+      },
+      {
+        "width": 960,
+        "url": "/media/forest-root-960.webp",
+        "bytes": 557880
+      },
+      {
+        "width": 1086,
+        "url": "/media/forest-root-1086.webp",
+        "bytes": 680558
+      }
+    ],
+    "sourceBytes": 2221596
+  },
+  "/projects/forest/forest-immersive.webp": {
+    "src": "/media/forest-woodland-1536.webp",
+    "srcset": "/media/forest-woodland-480.webp 480w, /media/forest-woodland-960.webp 960w, /media/forest-woodland-1440.webp 1440w, /media/forest-woodland-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forest-woodland-480.webp",
+        "bytes": 69818
+      },
+      {
+        "width": 960,
+        "url": "/media/forest-woodland-960.webp",
+        "bytes": 272386
+      },
+      {
+        "width": 1440,
+        "url": "/media/forest-woodland-1440.webp",
+        "bytes": 572912
+      },
+      {
+        "width": 1536,
+        "url": "/media/forest-woodland-1536.webp",
+        "bytes": 662142
+      }
+    ],
+    "sourceBytes": 2168772
+  },
+  "/projects/forest/forest-aerial.webp": {
+    "src": "/media/forest-aerial-1536.webp",
+    "srcset": "/media/forest-aerial-480.webp 480w, /media/forest-aerial-960.webp 960w, /media/forest-aerial-1440.webp 1440w, /media/forest-aerial-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forest-aerial-480.webp",
+        "bytes": 65894
+      },
+      {
+        "width": 960,
+        "url": "/media/forest-aerial-960.webp",
+        "bytes": 258090
+      },
+      {
+        "width": 1440,
+        "url": "/media/forest-aerial-1440.webp",
+        "bytes": 547288
+      },
+      {
+        "width": 1536,
+        "url": "/media/forest-aerial-1536.webp",
+        "bytes": 637926
+      }
+    ],
+    "sourceBytes": 2115924
+  },
+  "/projects/lexora/courtyard.webp": {
+    "src": "/media/lexora-courtyard-1536.webp",
+    "srcset": "/media/lexora-courtyard-480.webp 480w, /media/lexora-courtyard-960.webp 960w, /media/lexora-courtyard-1440.webp 1440w, /media/lexora-courtyard-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/lexora-courtyard-480.webp",
+        "bytes": 43024
+      },
+      {
+        "width": 960,
+        "url": "/media/lexora-courtyard-960.webp",
+        "bytes": 153816
+      },
+      {
+        "width": 1440,
+        "url": "/media/lexora-courtyard-1440.webp",
+        "bytes": 315434
+      },
+      {
+        "width": 1536,
+        "url": "/media/lexora-courtyard-1536.webp",
+        "bytes": 362652
+      }
+    ],
+    "sourceBytes": 1622984
+  },
+  "/projects/forma/residence.webp": {
+    "src": "/media/forma-residence-1536.webp",
+    "srcset": "/media/forma-residence-480.webp 480w, /media/forma-residence-960.webp 960w, /media/forma-residence-1440.webp 1440w, /media/forma-residence-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forma-residence-480.webp",
+        "bytes": 49994
+      },
+      {
+        "width": 960,
+        "url": "/media/forma-residence-960.webp",
+        "bytes": 192300
+      },
+      {
+        "width": 1440,
+        "url": "/media/forma-residence-1440.webp",
+        "bytes": 399304
+      },
+      {
+        "width": 1536,
+        "url": "/media/forma-residence-1536.webp",
+        "bytes": 459670
+      }
+    ],
+    "sourceBytes": 1808844
+  },
+  "/projects/forma/urban.webp": {
+    "src": "/media/forma-urban-1086.webp",
+    "srcset": "/media/forma-urban-480.webp 480w, /media/forma-urban-960.webp 960w, /media/forma-urban-1086.webp 1086w",
+    "width": 1086,
+    "height": 1448,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forma-urban-480.webp",
+        "bytes": 133604
+      },
+      {
+        "width": 960,
+        "url": "/media/forma-urban-960.webp",
+        "bytes": 492310
+      },
+      {
+        "width": 1086,
+        "url": "/media/forma-urban-1086.webp",
+        "bytes": 622952
+      }
+    ],
+    "sourceBytes": 2095006
+  },
+  "/projects/forma/interior.webp": {
+    "src": "/media/forma-interior-1086.webp",
+    "srcset": "/media/forma-interior-480.webp 480w, /media/forma-interior-960.webp 960w, /media/forma-interior-1086.webp 1086w",
+    "width": 1086,
+    "height": 1448,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/forma-interior-480.webp",
+        "bytes": 81990
+      },
+      {
+        "width": 960,
+        "url": "/media/forma-interior-960.webp",
+        "bytes": 308712
+      },
+      {
+        "width": 1086,
+        "url": "/media/forma-interior-1086.webp",
+        "bytes": 398590
+      }
+    ],
+    "sourceBytes": 1661862
+  },
+  "/images/lisbon-tram-cutout.png": {
+    "src": "/media/lisbon-tram-1536.webp",
+    "srcset": "/media/lisbon-tram-480.webp 480w, /media/lisbon-tram-960.webp 960w, /media/lisbon-tram-1440.webp 1440w, /media/lisbon-tram-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024,
+    "files": [
+      {
+        "width": 480,
+        "url": "/media/lisbon-tram-480.webp",
+        "bytes": 126292
+      },
+      {
+        "width": 960,
+        "url": "/media/lisbon-tram-960.webp",
+        "bytes": 446810
+      },
+      {
+        "width": 1440,
+        "url": "/media/lisbon-tram-1440.webp",
+        "bytes": 988176
+      },
+      {
+        "width": 1536,
+        "url": "/media/lisbon-tram-1536.webp",
+        "bytes": 1087206
+      }
+    ],
+    "sourceBytes": 2057321
+  },
+  "/images/vgraphiks-logo-transparent-lossless.webp": {
+    "src": "/media/vgraphiks-logo-2172.webp",
+    "srcset": "/media/vgraphiks-logo-360.webp 360w, /media/vgraphiks-logo-720.webp 720w, /media/vgraphiks-logo-1440.webp 1440w, /media/vgraphiks-logo-2172.webp 2172w",
+    "width": 2172,
+    "height": 724,
+    "files": [
+      {
+        "width": 360,
+        "url": "/media/vgraphiks-logo-360.webp",
+        "bytes": 15370
+      },
+      {
+        "width": 720,
+        "url": "/media/vgraphiks-logo-720.webp",
+        "bytes": 40194
+      },
+      {
+        "width": 1440,
+        "url": "/media/vgraphiks-logo-1440.webp",
+        "bytes": 120192
+      },
+      {
+        "width": 2172,
+        "url": "/media/vgraphiks-logo-2172.webp",
+        "bytes": 221234
+      }
+    ],
+    "sourceBytes": 222212
+  }
+}

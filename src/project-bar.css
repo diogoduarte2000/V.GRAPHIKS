@@ -1,0 +1,29 @@
+.portfolio-bar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  min-height: 36px;
+  padding: 0 var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #1b1d1d;
+  color: #f8f6ee;
+  font: 700 10px/1.2 Arial, sans-serif;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.portfolio-bar a { color: inherit; text-decoration: none; transition: color .2s ease; }
+.portfolio-bar a:hover { color: #ffc400; }
+.portfolio-bar a:focus-visible { outline: 2px solid #ffc400; outline-offset: 3px; }
+.portfolio-bar span { opacity: .55; }
+.skip-link:focus, .skip:focus { z-index: 90; }
+.lexora-bar + .nav { top: 36px; }
+.volta-bar + .volta-nav { top: 36px; }
+html:has(.portfolio-bar) { scroll-padding-top: 124px; }
+.volta-bar ~ main .volta-hero, .volta-bar ~ main.booking { min-height: calc(100vh - 124px); }
+@media (max-width: 650px) {
+  .portfolio-bar { font-size: 9px; }
+  .portfolio-bar span { font-size: 8px; }
+}
