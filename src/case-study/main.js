@@ -147,6 +147,25 @@ const UI_TEXT = {
 }
 
 const casesPt = {
+  overseas: {
+    "title": "OVERSEAS",
+    "category": "Website conceptual · Transporte internacional",
+    "year": "2026",
+    "lead": "Carga sem fronteiras. Uma nova perspetiva sobre a logística global.",
+    "intro": "OVERSEAS é um website conceptual para uma marca de transporte internacional de mercadorias. A experiência apresenta soluções marítimas, rodoviárias e aéreas, com uma frota 3D interativa e uma rede de rotas internacionais.",
+    "challenge": "Comunicar um serviço de logística complexo com clareza, sem sacrificar o impacto visual nem confundir exemplos de envios com dados reais.",
+    "approach": "Construímos modelos 3D originais de navio, camião e avião, com controlos de rotação e zoom. Um mapa mundial interativo permite explorar corredores de transporte e um formulário prepara os dados de um pedido de cotação.",
+    "design": "Vermelho e laranja de sinalização industrial, preto e branco, tipografia de grande escala e fotografia conceptual de terminais. A geometria e as transições dão unidade à experiência em diferentes ecrãs.",
+    "validation": "Revimos as interações 3D, a navegação por teclado, a legibilidade do mapa, a adaptação a dispositivos móveis e a distinção entre demonstração e serviço real.",
+    "outcome": "Um website responsivo completo, com identidade visual, frota 3D, mapa interativo, exemplos de tracking e preparação de pedidos de cotação no navegador. Não efetua reservas nem consulta envios reais.",
+    "siteUrl": "/projects/overseas/index.html",
+    "theme": "overseas",
+    "steps": [
+      "Identidade e direção visual",
+      "Frota 3D e cartografia interativa",
+      "Experiência responsiva e planeamento de envios"
+    ]
+  },
   lexora: {
     title: 'LEXORA', category: 'Identidade digital · Advocacia', year: '2026',
     lead: 'Uma presença institucional para a advocacia empresarial.',
@@ -225,6 +244,25 @@ const casesPt = {
 }
 
 const casesEn = {
+  overseas: {
+    "title": "OVERSEAS",
+    "category": "Website concept · International freight",
+    "year": "2026",
+    "lead": "Cargo without borders. A new perspective on global logistics.",
+    "intro": "OVERSEAS is a conceptual international freight website. It presents ocean, road and air transport services through an interactive 3D fleet and a network of shipping corridors.",
+    "challenge": "Make complex logistics easy to understand without losing visual impact or mistaking illustrative shipment examples for live data.",
+    "approach": "We built original 3D models of a vessel, truck and aircraft with rotation and zoom controls. An interactive world map explores shipping corridors, while a form prepares a freight quote request.",
+    "design": "Industrial orange and red, black and white, bold typography and conceptual terminal photography. The geometry and transitions unify the experience across screens.",
+    "validation": "We reviewed 3D interactions, keyboard navigation, map readability, mobile layouts and the distinction between demonstration features and live services.",
+    "outcome": "A complete responsive concept website with visual identity, 3D fleet, interactive map, sample tracking and local quote-request preparation. It does not book or track real shipments.",
+    "siteUrl": "/projects/overseas/index.html",
+    "theme": "overseas",
+    "steps": [
+      "Identity and visual direction",
+      "3D fleet and interactive cartography",
+      "Responsive design and shipment planning"
+    ]
+  },
   lexora: {
     title: 'LEXORA', category: 'Digital Identity · Corporate Law', year: '2026',
     lead: 'An institutional digital presence for corporate law.',
@@ -454,7 +492,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
   ],
 }
 
-const projectOrder = ['lexora', 'forma', 'volta', 'mussulanda', 'forest', 'lisboa-living', 'kairos-ops']
+const projectOrder = ['lexora', 'forma', 'volta', 'mussulanda', 'forest', 'overseas', 'lisboa-living', 'kairos-ops']
 let currentLang = setLang(getLang())
 let currentProjectKey = document.body.dataset.project
 let cmsOverrides = {}
@@ -945,7 +983,7 @@ caseRoot.addEventListener('click', async event => {
   const arrow = event.target.closest('.project-switcher-link')
   if (!arrow) return
   if (switching) { event.preventDefault(); return }
-  const nextKey = new URL(arrow.href).pathname.match(/^\/projects\/(lexora|forma|volta|mussulanda|forest|lisboa-living|kairos-ops)\/case-study\/$/)?.[1]
+  const nextKey = new URL(arrow.href).pathname.match(/^\/projects\/(lexora|forma|volta|mussulanda|forest|overseas|lisboa-living|kairos-ops)\/case-study\/$/)?.[1]
   if (!nextKey) return
   event.preventDefault()
   switching = true
@@ -974,7 +1012,7 @@ caseRoot.addEventListener('click', async event => {
 })
 
 window.addEventListener('popstate', () => {
-  const key = location.pathname.match(/^\/projects\/(lexora|forma|volta|mussulanda|forest|lisboa-living|kairos-ops)\/case-study\/$/)?.[1]
+  const key = location.pathname.match(/^\/projects\/(lexora|forma|volta|mussulanda|forest|overseas|lisboa-living|kairos-ops)\/case-study\/$/)?.[1]
   if (key) {
     currentProjectKey = key
     render(getActiveCase(key))

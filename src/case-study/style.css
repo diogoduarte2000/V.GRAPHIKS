@@ -51,3 +51,8 @@ html{overflow-x:hidden}.case-hero h1{outline:none}html[data-case-slide="left"]::
 .case-lang-btn{appearance:none;border:0;background:transparent;color:var(--muted);font:700 10px/1 'DM Sans',sans-serif;letter-spacing:.06em;padding:5px 9px;border-radius:100px;cursor:pointer;transition:background .2s,color .2s}
 .case-lang-btn.is-active{background:var(--ink);color:var(--bg)}
 @media(max-width:700px){.workflow-nodes{grid-template-columns:1fr}.case-example-tab{font-size:11px;padding:10px 8px}.case-nav-right{gap:8px}.case-nav .back-link{white-space:nowrap}.project-switcher-link{top:auto;bottom:14px;transform:none}}
+
+.theme-overseas { --bg: #f7f5f0; --ink: #171715; --muted: #605e57; --line: #c9c5bb; --accent: #c53b22; --panel: #eae5dc; }
+.theme-overseas .case-hero h1 { font-weight: 700; font-size: clamp(48px, 12.6vw, 195px); letter-spacing: -.075em; }
+.theme-overseas .case-hero h1:focus-visible { outline-color: #c53b22; }
+@media(max-width:700px){.theme-overseas .case-hero h1{font-size:clamp(44px,13.2vw,88px)}}

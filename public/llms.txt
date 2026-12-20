@@ -17,6 +17,7 @@
 8. **Business AI Workflows & Agents (`Workflows de IA & Automação para Empresas`)**: Automated pipelines connected to email, WhatsApp, CRM, proposals, and internal RAG knowledge bases.
 
 ## Featured Case Studies
+- [OVERSEAS — Global Freight](https://vgraphiks.pt/projects/overseas/case-study/): International freight website concept with an interactive 3D fleet, world route map and local quote planning.
 - [Mussulanda — Brand Symbol & Logo](https://vgraphiks.pt/projects/mussulanda/case-study/): Real client logo design for a maritime tour brand in Luanda.
 - [LISBOA LIVING — Real Estate Virtual Staging & AI Lighting](https://vgraphiks.pt/projects/lisboa-living/case-study/): Interactive pixel-aligned Before/After real estate AI showcase (living room virtual staging, bedroom renovation cleanup, and overcast-to-golden-hour facade relighting).
 - [KAIROS OPS — Corporate AI Training & Business Workflows](https://vgraphiks.pt/projects/kairos-ops/case-study/): Practical company AI adoption program covering lead triage + CRM sync, RAG proposal drafting, and 3-week department enablement.

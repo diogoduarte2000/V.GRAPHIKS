@@ -46,6 +46,7 @@ export default defineConfig(({ mode }) => {
         input: {
           main: fileURLToPath(new URL('./index.html', import.meta.url)),
           forest: fileURLToPath(new URL('./projects/forest/index.html', import.meta.url)),
+          overseasCase: fileURLToPath(new URL('./projects/overseas/case-study/index.html', import.meta.url)),
           forestCase: fileURLToPath(new URL('./projects/forest/case-study/index.html', import.meta.url)),
           bosque: fileURLToPath(new URL('./projects/bosque/index.html', import.meta.url)),
           bosqueCase: fileURLToPath(new URL('./projects/bosque/case-study/index.html', import.meta.url)),

@@ -34,6 +34,14 @@ export function setLang(lang, options = {}) {
 
 export const HOME_COPY = {
   en: {
+    overseasCoverTitle: "Cargo without borders.",
+    overseasCoverLabel: "OCEAN / ROAD / AIR · INTERACTIVE 3D",
+    overseasTag1: "Conceptual",
+    overseasTag2: "Website · Interactive 3D",
+    overseasTitle: "OVERSEAS — Global Freight ↗",
+    overseasDesc: "An international freight website with interactive 3D transport models, a world route map and a shipment planning experience.",
+    overseasProofLabel: "DELIVERABLES",
+    overseasProofVal: "Identity, responsive website, 3D fleet and interactive map.",
     title: 'V.GRAPHIKS | Graphic Designer, Branding & AI Consulting in Lisbon',
     metaDescription: 'V.GRAPHIKS is a graphic design studio and AI consultancy in Lisbon, Portugal: branding, logos, web design, real estate AI virtual staging, team AI training, and business workflows.',
     navLabel: 'Main navigation',
@@ -183,6 +191,14 @@ Target timeline:
 Thank you!`,
   },
   pt: {
+    overseasCoverTitle: "Carga sem fronteiras.",
+    overseasCoverLabel: "MAR / TERRA / AR · 3D INTERATIVO",
+    overseasTag1: "Conceptual",
+    overseasTag2: "Website · 3D interativo",
+    overseasTitle: "OVERSEAS — Transporte internacional ↗",
+    overseasDesc: "Um website de transporte internacional com modelos 3D interativos, um mapa de rotas mundiais e uma experiência de planeamento de envios.",
+    overseasProofLabel: "PEÇAS CRIADAS",
+    overseasProofVal: "Identidade, website responsivo, frota 3D e mapa interativo.",
     title: 'V.GRAPHIKS | Designer Gráfico, Branding & Consultoria de IA em Lisboa',
     metaDescription: 'A V.GRAPHIKS é um estúdio de design gráfico e consultoria de IA em Lisboa: criação de logótipos, branding, web design, virtual staging IA para imobiliárias, formação e workflows para empresas.',
     navLabel: 'Navegação principal',
