@@ -22,3 +22,17 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local configuration and previous CMS backup
+.env
+.env.*
+!.env.example
+.strapi-backup.local/
+cms/.sanity/
+
+.vercel
+.env*
+
+.vercel/
+.claude/
+docs/deployment-private.json

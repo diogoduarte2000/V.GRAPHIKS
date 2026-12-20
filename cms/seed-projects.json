@@ -1,0 +1,150 @@
+[
+  {
+    "_id": "project-lexora",
+    "_type": "project",
+    "title": "LEXORA — Advocacia empresarial",
+    "slug": {
+      "_type": "slug",
+      "current": "lexora"
+    },
+    "projectType": "website",
+    "clientType": "concept",
+    "category": "Advocacia empresarial",
+    "description": "Conceito de sociedade de advogados com fotografia de arquitetura, áreas de prática detalhadas e contacto integrado.",
+    "lead": "Uma presença institucional para a advocacia empresarial.",
+    "challenge": "Aproximar o protótipo da estrutura e da credibilidade visual dos sites de advocacia, sem inventar equipa, prémios ou resultados.",
+    "approach": "A pesquisa de cinco sociedades portuguesas orientou a navegação, a apresentação da sociedade e os serviços. Cada área abre uma ficha e permite iniciar o contacto com o assunto selecionado.",
+    "design": "Azul ardósia, branco quente e bronze discreto. Fotografia de arquitetura original, títulos serifados e ícones lineares.",
+    "validation": "Verificámos os percursos das áreas para o contacto, as fichas por teclado, o menu móvel e o formulário demonstrativo em desktop e telemóvel.",
+    "outcome": "Um website conceptual com apresentação da sociedade, fichas de áreas, método de trabalho e contacto. Fotografia gerada e sociedade fictícia.",
+    "steps": [
+      "Pesquisa de referências",
+      "Arquitetura de informação",
+      "Design e interação"
+    ],
+    "url": "/projects/lexora/",
+    "year": 2026,
+    "featured": true,
+    "order": 0
+  },
+  {
+    "_id": "project-forma",
+    "_type": "project",
+    "title": "FORMA — Architecture & Construction",
+    "slug": {
+      "_type": "slug",
+      "current": "forma"
+    },
+    "projectType": "website",
+    "clientType": "concept",
+    "category": "Arquitetura e construção",
+    "description": "Conceito de atelier de arquitetura e construção de luxo: fotografia original, materiais e uma presença industrial sóbria.",
+    "lead": "Arquitetura, matéria e precisão.",
+    "challenge": "Criar uma presença de arquitetura e construção de luxo, com uma linguagem industrial e material, sem inventar obras concluídas ou credenciais profissionais.",
+    "approach": "A estrutura apresenta o atelier, os estudos de edifício e interior, as áreas de atuação e o processo de projeto. O contacto abre um formulário demonstrativo integrado.",
+    "design": "Creme, branco e cinzento mineral, com apontamentos laranja. Fotografia de arquitetura original, reveals suaves de nuvens e um O hexagonal na marca FORMA.",
+    "validation": "Verificámos a navegação, os reveals com alternativa para movimento reduzido, os dois logótipos, as secções expansíveis e o formulário demonstrativo em desktop e telemóvel.",
+    "outcome": "Um website conceptual de arquitetura e construção de luxo, com linguagem industrial, fotografia original e contacto integrado. O desenho axonométrico mantém o reveal pintado na secção do processo.",
+    "steps": [
+      "Direção de arquitetura e materiais",
+      "Imagens conceptuais originais",
+      "Website e percurso de contacto"
+    ],
+    "url": "/projects/forma/",
+    "year": 2026,
+    "featured": true,
+    "order": 1
+  },
+  {
+    "_id": "project-volta",
+    "_type": "project",
+    "title": "VOLTA — Lisboa em tuk tuk",
+    "slug": {
+      "_type": "slug",
+      "current": "volta"
+    },
+    "projectType": "website",
+    "clientType": "concept",
+    "category": "Turismo em Lisboa",
+    "description": "Marca conceptual de passeios privados com landing page e ecrã visual de reserva.",
+    "lead": "Lisboa, vista sem pressa.",
+    "challenge": "Criar uma marca de turismo com referências locais reconhecíveis.",
+    "approach": "A página organiza a escolha por duração, lugares e percurso. A reserva continua a experiência e permite voltar aos passeios.",
+    "design": "Azul de azulejo e do Tejo, branco, preto e amarelo dos elétricos, com fotografia de Lisboa.",
+    "validation": "Revimos o percurso entre os passeios e a reserva e acrescentámos uma ligação visível para voltar atrás.",
+    "outcome": "Uma experiência visual de descoberta e reserva. O formulário não processa reservas reais.",
+    "steps": [
+      "Identidade local",
+      "Landing page",
+      "Fluxo de reserva"
+    ],
+    "url": "/projects/volta/",
+    "year": 2026,
+    "featured": true,
+    "order": 2
+  },
+  {
+    "_id": "project-mussulanda",
+    "_type": "project",
+    "title": "Mussulanda — Logótipo",
+    "slug": {
+      "_type": "slug",
+      "current": "mussulanda"
+    },
+    "projectType": "logo",
+    "clientType": "client",
+    "category": "Tours em Luanda",
+    "cover": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-5c65d9a8d0e8d1c62bd35430c14ba4c2f92ef554-1280x601-webp"
+      }
+    },
+    "description": "Criação do logótipo para uma marca de tours em Luanda.",
+    "lead": "Um logótipo criado para uma marca de tours em Luanda.",
+    "approach": "Criação do logótipo apresentado nesta página.",
+    "outcome": "Logótipo. Este projeto não inclui um website criado pela V.GRAPHIKS.",
+    "socialLinks": {
+      "_type": "object",
+      "instagram": "https://www.instagram.com/mussuluanda_tours/"
+    },
+    "featured": true,
+    "order": 3
+  },
+  {
+    "_id": "project-forest",
+    "_type": "project",
+    "title": "FOREST — Arquitetura com raízes",
+    "slug": {
+      "_type": "slug",
+      "current": "forest"
+    },
+    "projectType": "website",
+    "clientType": "concept",
+    "category": "Experiência 3D · Arquitetura sustentável",
+    "description": "FOREST é um estúdio fictício de arquitetura e construção consciente. O projeto junta uma identidade editorial, uma floresta interativa em 3D e uma narrativa sobre matéria, lugar e formas de habitar.",
+    "url": "/projects/forest/",
+    "year": 2026,
+    "featured": true,
+    "order": 4,
+    "steps": [
+      "Paisagem modelada em 3D",
+      "Narrativa de matéria e lugar",
+      "Interação e adaptação ao ecrã"
+    ],
+    "lead": "Uma presença digital que começa por habitar a paisagem.",
+    "challenge": "Criar uma experiência imersiva com detalhe e personalidade, mantendo a navegação clara e os controlos utilizáveis em diferentes ecrãs.",
+    "approach": "A visita começa numa maquete original: terreno, árvores, casa, deck e interior são gerados em código. O visitante pode rodar a vista, mudar a luz e separar a cobertura e as paredes. A narrativa continua pela paisagem, os materiais e o processo.",
+    "design": "Grafite, sálvia pastel, papel e castanho claro. Tipografia de traço limpo com um contraste serifado, fotografia de floresta e uma visualização arquitetónica criada para o conceito.",
+    "validation": "O protótipo inclui controlos com etiquetas, navegação por teclado nos materiais, diálogos com fecho e regresso ao contexto, um formulário sem envio de dados e uma imagem alternativa quando o dispositivo não suporta WebGL. As animações respeitam a preferência de movimento reduzido.",
+    "outcome": "Um website conceptual completo, com maquete 3D, exploração de materiais, estudos de habitação e contacto demonstrativo. A arquitetura, o estúdio e os estudos são fictícios; não se apresentam obras construídas ou resultados ambientais medidos.",
+    "cover": {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-0dae893f7a4e13b959ca8f98f3c61dac469e1324-1536x1024-webp"
+      }
+    }
+  }
+]

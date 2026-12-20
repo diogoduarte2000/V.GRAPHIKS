@@ -1,239 +1,165 @@
 import './style.css'
+import './editorial.css'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from '@studio-freight/lenis'
+import { initSelectedProjects } from './projects.js'
+import { getLang, setLang, HOME_COPY } from './shared/i18n.js'
+import { initAnalytics, bindMarketingEvents, trackEvent } from './shared/analytics.js'
+
+initAnalytics()
+bindMarketingEvents()
+
+const selectedProjectsReady = initSelectedProjects()
+let currentLang = setLang(getLang())
 
 gsap.registerPlugin(ScrollTrigger)
 
-// ── Preloader ──
-const preloader = document.getElementById('preloader')
-const barFill = document.querySelector('.preloader-bar-fill')
-let progress = 0
-
-const preloadInterval = setInterval(() => {
-  progress += Math.random() * 15 + 5
-  if (progress >= 100) {
-    progress = 100
-    clearInterval(preloadInterval)
-    setTimeout(() => {
-      preloader.classList.add('hidden')
-      document.body.style.overflow = ''
-      initAll()
-    }, 400)
-  }
-  barFill.style.width = `${progress}%`
-}, 150)
-
-// ── Custom Cursor ──
-const cursor = document.getElementById('cursor')
-const follower = document.getElementById('cursor-follower')
-let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0, followerX = 0, followerY = 0
-
-if (cursor && follower) {
-  document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX
-    mouseY = e.clientY
-  })
-
-  const animateCursor = () => {
-    cursorX += (mouseX - cursorX) * 0.35
-    cursorY += (mouseY - cursorY) * 0.35
-    followerX += (mouseX - followerX) * 0.15
-    followerY += (mouseY - followerY) * 0.15
-
-    cursor.style.left = `${cursorX}px`
-    cursor.style.top = `${cursorY}px`
-    follower.style.left = `${followerX}px`
-    follower.style.top = `${followerY}px`
-
-    requestAnimationFrame(animateCursor)
-  }
-  animateCursor()
-
-  // Hover effects for interactive elements
-  const hoverTargets = document.querySelectorAll('a, button, .project-card, .service-item')
-  hoverTargets.forEach(el => {
-    el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'))
-    el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'))
-  })
-}
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // ── Smooth Scroll (Lenis) ──
-const lenis = new Lenis({
+// Share GSAP's frame clock; native scrolling needs no animation loop.
+const lenis = !reducedMotion && matchMedia('(pointer: fine)').matches ? new Lenis({
   duration: 1.2,
-  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-  direction: 'vertical',
-  gestureDirection: 'vertical',
-  smooth: true,
-  mouseMultiplier: 1,
+  easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
   smoothTouch: false,
-  touchMultiplier: 2,
-  infinite: false,
-})
-
-function raf(time) {
-  lenis.raf(time)
-  requestAnimationFrame(raf)
+}) : null
+if (lenis) {
+  gsap.ticker.add(time => lenis.raf(time * 1000))
+  lenis.on('scroll', ScrollTrigger.update)
 }
-requestAnimationFrame(raf)
 
-// ── Hamburger Menu ──
+document.fonts.ready.then(() => ScrollTrigger.refresh())
+window.addEventListener('load', () => ScrollTrigger.refresh())
+
+// ── Language Toggle & i18n ──
 const hamburger = document.getElementById('hamburger')
 const mobileMenu = document.getElementById('mobile-menu')
+const navbar = document.getElementById('navbar')
+const logoLink = navbar?.querySelector('.logo')
+const heroTitle = document.getElementById('hero-title')
 
+function applyHomeLanguage(lang) {
+  currentLang = setLang(lang)
+  const dict = HOME_COPY[currentLang] || HOME_COPY.en
+  document.title = dict.title
+  const baseSiteUrl = (import.meta.env.VITE_SITE_URL || 'https://vgraphiks.pt').replace(/\/+$/, '')
+  const canonicalHref = currentLang === 'pt' ? `${baseSiteUrl}/?lang=pt` : `${baseSiteUrl}/`
+  const metaDesc = document.getElementById('meta-description')
+  const ogTitle = document.getElementById('og-title')
+  const ogDesc = document.getElementById('og-description')
+  const ogUrl = document.getElementById('og-url')
+  const ogLocale = document.getElementById('og-locale')
+  const twTitle = document.getElementById('twitter-title')
+  const twDesc = document.getElementById('twitter-description')
+  const canonicalLink = document.getElementById('canonical-link')
+  if (metaDesc && dict.metaDescription) metaDesc.setAttribute('content', dict.metaDescription)
+  if (ogTitle) ogTitle.setAttribute('content', dict.title)
+  if (ogDesc && dict.metaDescription) ogDesc.setAttribute('content', dict.metaDescription)
+  if (ogUrl) ogUrl.setAttribute('content', canonicalHref)
+  if (ogLocale) ogLocale.setAttribute('content', currentLang === 'pt' ? 'pt_PT' : 'en_US')
+  if (twTitle) twTitle.setAttribute('content', dict.title)
+  if (twDesc && dict.metaDescription) twDesc.setAttribute('content', dict.metaDescription)
+  if (canonicalLink) canonicalLink.setAttribute('href', canonicalHref)
+
+  if (navbar) navbar.setAttribute('aria-label', dict.navLabel)
+  if (logoLink) logoLink.setAttribute('aria-label', dict.navLogoLabel)
+  if (heroTitle) heroTitle.setAttribute('aria-label', dict.heroAriaLabel)
+  if (hamburger && mobileMenu) {
+    const isOpen = mobileMenu.classList.contains('active')
+    hamburger.setAttribute('aria-label', isOpen ? dict.menuCloseLabel : dict.menuOpenLabel)
+  }
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n
+    if (key in dict) el.textContent = dict[key]
+  })
+
+  document.querySelectorAll('[data-lang-switch]').forEach(btn => {
+    const active = btn.dataset.langSwitch === currentLang
+    btn.classList.toggle('is-active', active)
+    btn.setAttribute('aria-pressed', String(active))
+  })
+}
+
+document.querySelectorAll('[data-lang-switch]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const nextLang = btn.dataset.langSwitch
+    applyHomeLanguage(nextLang)
+    trackEvent('language_switch', { language: nextLang })
+    ScrollTrigger.refresh()
+  })
+})
+
+applyHomeLanguage(currentLang)
+
+// ── Hamburger Menu ──
 if (hamburger && mobileMenu) {
   hamburger.addEventListener('click', () => {
     hamburger.classList.toggle('active')
     mobileMenu.classList.toggle('active')
+    const isOpen = mobileMenu.classList.contains('active')
+    const dict = HOME_COPY[currentLang] || HOME_COPY.en
+    document.body.classList.toggle('menu-open', isOpen)
+    hamburger.setAttribute('aria-expanded', String(isOpen))
+    hamburger.setAttribute('aria-label', isOpen ? dict.menuCloseLabel : dict.menuOpenLabel)
     if (mobileMenu.classList.contains('active')) {
-      lenis.stop()
+      lenis?.stop()
     } else {
-      lenis.start()
+      lenis?.start()
     }
   })
 
   mobileMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
+      const dict = HOME_COPY[currentLang] || HOME_COPY.en
       hamburger.classList.remove('active')
       mobileMenu.classList.remove('active')
-      lenis.start()
+      document.body.classList.remove('menu-open')
+      hamburger.setAttribute('aria-expanded', 'false')
+      hamburger.setAttribute('aria-label', dict.menuOpenLabel)
+      lenis?.start()
     })
   })
 }
 
 // ── Main Init ──
 function initAll() {
-  splitText()
   initAnimations()
   initCounters()
-  initMagnetic()
-  initServiceHover()
-}
-
-// ── Text Splitting ──
-function splitText() {
-  const heroTitle = document.querySelector('.hero h1')
-  if (heroTitle) {
-    const text = heroTitle.innerHTML
-    // Split by <br> and spaces, but keep structure
-    // This is a simplified version for this specific H1
-    const parts = text.split('<br>')
-    let newHTML = ''
-    
-    parts.forEach((part, index) => {
-      const wrapper = document.createElement('div')
-      wrapper.className = 'line-wrapper'
-      
-      // Handle the spans inside the second part
-      const temp = document.createElement('div')
-      temp.innerHTML = part
-      
-      const nodes = Array.from(temp.childNodes)
-      nodes.forEach(node => {
-        if (node.nodeType === Node.TEXT_NODE) {
-          const chars = node.textContent.split('')
-          chars.forEach(char => {
-            if (char === ' ') {
-              newHTML += ' '
-            } else {
-              newHTML += `<span class="char">${char}</span>`
-            }
-          })
-        } else if (node.nodeType === Node.ELEMENT_NODE) {
-          const char = node.textContent
-          const className = node.className
-          newHTML += `<span class="char ${className}">${char}</span>`
-        }
-      })
-      
-      if (index === 0) newHTML += '<br>'
-    })
-    
-    heroTitle.innerHTML = newHTML
-  }
+  if (!reducedMotion && window.matchMedia('(pointer: fine)').matches) initMagnetic()
+  ScrollTrigger.refresh()
 }
 
 function initAnimations() {
-  // Hero entrance
-  const tl = gsap.timeline()
-  
-  // Animate characters
-  tl.from('.char', {
-    y: 100,
-    opacity: 0,
-    duration: 1,
-    stagger: 0.02,
-    ease: 'power4.out',
-    delay: 0.2
-  })
-  .from('.hero-sub p', { y: 30, opacity: 0, duration: 1, ease: 'power3.out' }, '-=0.7')
-  .from('.hero-meta', { y: 20, opacity: 0, duration: 0.8, ease: 'power3.out' }, '-=0.6')
-  .from('.shape', { scale: 0, opacity: 0, duration: 1.5, stagger: 0.2, ease: 'elastic.out(1, 0.5)' }, '-=1.2')
-  .from('.hero-scroll-indicator', { opacity: 0, y: 20, duration: 0.8 }, '-=0.5')
-
-  // Scroll reveals
-  document.querySelectorAll('[data-reveal]').forEach(el => {
-    if (el.closest('.hero')) return
-    gsap.from(el, {
-      scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none reverse' },
-      y: 50, opacity: 0, duration: 1, ease: 'power3.out'
+  if (reducedMotion) return
+  gsap.from('.hero-title-line', { y: 55, opacity: 0, duration: .95, stagger: .12, ease: 'power3.out' })
+  gsap.from('.shape', { scale: .6, opacity: 0, duration: 1.2, stagger: .1, ease: 'power3.out', delay: .15 })
+  gsap.from('.hero-bottom', { y: 20, opacity: 0, duration: .8, delay: .3, ease: 'power3.out' })
+  // Native intersections remain accurate when CMS images or fonts change layout.
+  const reveals = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return
+      gsap.fromTo(entry.target, { y: 24, opacity: .5 }, { y: 0, opacity: 1, duration: .65, ease: 'power2.out' })
+      reveals.unobserve(entry.target)
     })
-  })
-
-  // Parallax shapes
-  gsap.to('.circle', {
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
-    y: 120, x: -60
-  })
-  gsap.to('.square', {
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
-    y: -160, rotation: 45
-  })
-  gsap.to('.triangle', {
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
-    y: 80, x: 40, rotation: 20
-  })
-}
-
-// ── Service Hover Image ──
-function initServiceHover() {
-  const serviceItems = document.querySelectorAll('.service-item')
-  const hoverContainer = document.getElementById('service-hover-img')
-  const hoverImg = hoverContainer.querySelector('img')
-  
-  serviceItems.forEach(item => {
-    item.addEventListener('mouseenter', () => {
-      const imgSrc = item.getAttribute('data-service-img')
-      hoverImg.src = imgSrc
-      hoverContainer.classList.add('active')
-    })
-    
-    item.addEventListener('mouseleave', () => {
-      hoverContainer.classList.remove('active')
-    })
-    
-    item.addEventListener('mousemove', (e) => {
-      // Offset to follow cursor nicely
-      gsap.to(hoverContainer, {
-        x: e.clientX + 20,
-        y: e.clientY - 200,
-        duration: 0.6,
-        ease: 'power3.out'
-      })
-    })
-  })
+  }, { threshold: .05 })
+  document.querySelectorAll('[data-reveal]').forEach(el => reveals.observe(el))
+  gsap.to('.shape-stage .square', { scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }, y: -45, rotation: -10 })
+  gsap.to('.shape-stage .circle', { scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }, y: 35 })
+  gsap.to('.shape-stage .triangle', { scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }, y: -25, rotation: 10 })
 }
 
 // ── Magnetic Effect ──
 function initMagnetic() {
-  const magnets = document.querySelectorAll('.hamburger, .scroll-cta, .action-btn')
-  
+  const magnets = document.querySelectorAll('.hero-work-link .round-arrow')
+
   magnets.forEach(btn => {
     btn.addEventListener('mousemove', (e) => {
       const rect = btn.getBoundingClientRect()
       const x = e.clientX - rect.left - rect.width / 2
       const y = e.clientY - rect.top - rect.height / 2
-      
+
       gsap.to(btn, {
         x: x * 0.3,
         y: y * 0.3,
@@ -241,7 +167,7 @@ function initMagnetic() {
         ease: 'power2.out'
       })
     })
-    
+
     btn.addEventListener('mouseleave', () => {
       gsap.to(btn, {
         x: 0,
@@ -257,6 +183,7 @@ function initMagnetic() {
 function initCounters() {
   document.querySelectorAll('[data-count]').forEach(el => {
     const target = parseInt(el.getAttribute('data-count'))
+    if (reducedMotion) { el.textContent = target; return }
     gsap.to(el, {
       scrollTrigger: { trigger: el, start: 'top 85%', once: true },
       duration: 2, ease: 'power2.out',
@@ -270,39 +197,30 @@ function initCounters() {
 }
 
 // ── Digital Clock ──
-const updateClock = () => {
-  const clockEl = document.getElementById('clock')
-  if (clockEl) {
-    const now = new Date()
-    clockEl.textContent = [now.getHours(), now.getMinutes(), now.getSeconds()]
-      .map(n => String(n).padStart(2, '0')).join(':')
+const clockEl = document.getElementById('clock')
+if (clockEl) {
+  let timer, visible = false
+  const updateClock = () => {
+    clockEl.textContent = new Date().toLocaleTimeString('pt-PT', { hour12: false })
   }
+  const syncClock = () => {
+    clearInterval(timer)
+    if (visible && !document.hidden) { updateClock(); timer = setInterval(updateClock, 1000) }
+  }
+  const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; syncClock() })
+  observer.observe(clockEl)
+  document.addEventListener('visibilitychange', syncClock)
+  updateClock()
 }
-setInterval(updateClock, 1000)
-updateClock()
 
 // ── Email Template ──
 const emailBtn = document.getElementById('email-btn')
 if (emailBtn) {
   emailBtn.addEventListener('click', () => {
     const email = 'v.graphikscorp@gmail.com'
-    const subject = encodeURIComponent('Consulta de Projeto - V.GRAPHIKS')
-    const body = encodeURIComponent(
-`Olá V.GRAPHIKS,
-
-Gostaria de solicitar informações para um novo projeto.
-
-Serviço pretendido: 
-[ Branding / Web Design / Social Media / Outro ]
-
-Descrição do projeto:
-[ Breve descrição do que necessita ]
-
-Prazo pretendido:
-[ Data ou tempo estimado ]
-
-Obrigado!`
-    )
+    const dict = HOME_COPY[currentLang] || HOME_COPY.en
+    const subject = encodeURIComponent(dict.emailSubject)
+    const body = encodeURIComponent(dict.emailBody)
     window.location.href = `mailto:${email}?subject=${subject}&body=${body}`
   })
 }
@@ -311,7 +229,21 @@ Obrigado!`
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
     e.preventDefault()
-    const target = document.querySelector(this.getAttribute('href'))
-    if (target) lenis.scrollTo(target)
+    const hash = this.getAttribute('href')
+    const target = hash === '#' ? document.documentElement : document.getElementById(hash.slice(1))
+    if (!target) return
+    if (lenis) lenis.scrollTo(target, { offset: -90 })
+    else window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + scrollY - 90), behavior: reducedMotion ? 'instant' : 'smooth' })
   })
 })
+
+// Close the mobile menu with Escape and return focus to its trigger.
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && mobileMenu.classList.contains('active')) {
+    hamburger.click()
+    hamburger.focus()
+  }
+})
+
+initAll()
+selectedProjectsReady.then(() => ScrollTrigger.refresh())

@@ -1,0 +1,36 @@
+# V.GRAPHIKS — Graphic Design Studio & AI Consulting (Lisbon, Portugal)
+
+> V.GRAPHIKS (`v.graphiks`) is an independent Graphic Design, Branding, Web Design, and Artificial Intelligence Consulting studio based in Lisbon, Portugal (`Lisboa, PT`), serving clients across Portugal, Europe, and Portuguese-speaking markets.
+
+## Core Positioning (EN / PT)
+- **English**: Graphic design studio & AI consultant in Lisbon specializing in brand identity, logos, editorial websites, social media systems, real estate AI image editing (virtual staging & relighting), corporate AI team training, and automated business workflows.
+- **Português**: Estúdio de design gráfico e consultoria de Inteligência Artificial em Lisboa especializado em branding, criação de logótipos, web design, social media, edição de imagem com IA e virtual staging para imobiliárias, formação prática de IA para equipas e criação de workflows automáticos para empresas.
+
+## Services
+1. **Branding & Visual Identity (`Branding & Identidade Visual`)**: Logo design, color systems, typography, brand guidelines.
+2. **Web Design & Interactive Experiences (`Web Design & Websites`)**: High-converting responsive websites, landing pages, editorial digital experiences, 3D/WebGL concepts.
+3. **Social Media Design (`Design para Redes Sociais`)**: Templates, visual direction, and content systems.
+4. **Graphic Design (`Design Gráfico`)**: Print and digital collateral, posters, stationery, business presentations.
+5. **AI Image Editing & Virtual Staging (`Edição de Imagem com IA para Imobiliárias`)**: Real estate virtual staging, clutter/construction removal, natural solar relighting, sky replacement, and brand product mockups preserving 100% real room geometry.
+6. **AI Visuals & Product Mockups (`Produção Visual & Mockups IA`)**: Campaign visuals, product scenes, and consistent brand variations.
+7. **Corporate AI Team Training & Strategy (`Formação de Equipas & Consultoria de IA`)**: Department-level workshops, prompt playbooks, AI tool selection, and data privacy governance.
+8. **Business AI Workflows & Agents (`Workflows de IA & Automação para Empresas`)**: Automated pipelines connected to email, WhatsApp, CRM, proposals, and internal RAG knowledge bases.
+
+## Featured Case Studies
+- [OVERSEAS — Global Freight](https://vgraphiks.pt/projects/overseas/case-study/): International freight website concept with an interactive 3D fleet, world route map and local quote planning.
+- [Mussulanda — Brand Symbol & Logo](https://vgraphiks.pt/projects/mussulanda/case-study/): Real client logo design for a maritime tour brand in Luanda.
+- [LISBOA LIVING — Real Estate Virtual Staging & AI Lighting](https://vgraphiks.pt/projects/lisboa-living/case-study/): Interactive pixel-aligned Before/After real estate AI showcase (living room virtual staging, bedroom renovation cleanup, and overcast-to-golden-hour facade relighting).
+- [KAIROS OPS — AI Consulting & Automation](https://vgraphiks.pt/projects/kairos-ops/case-study/): Practical AI consulting and team training with illustrative scenarios for lead triage, CRM sync, and RAG-assisted proposal drafting.
+- [FOREST — Rooted Architecture 3D Experience](https://vgraphiks.pt/projects/forest/case-study/): Interactive WebGL timber cabin and sustainable architecture concept.
+- [LEXORA — Corporate Law Digital Identity](https://vgraphiks.pt/projects/lexora/case-study/): Editorial website concept for a Portuguese corporate law firm.
+- [FORMA — Luxury Architecture & Construction](https://vgraphiks.pt/projects/forma/case-study/): Industrial-luxury architecture studio identity and website.
+- [VOLTA — Private Tuk Tuk Tours in Lisbon](https://vgraphiks.pt/projects/volta/case-study/): Local tourism brand identity, landing page, and booking flow.
+
+## Contact & Location
+- **Studio**: V.GRAPHIKS (`v.graphiks`)
+- **Location**: Lisbon, Portugal (`Lisboa, Portugal`)
+- **Phone / WhatsApp**: +351 933 402 201 (`https://wa.me/351933402201`)
+- **Email**: v.graphikscorp@gmail.com
+- **Instagram**: https://instagram.com/v.graphiks
+- **Behance**: https://behance.net/vgraphiks
+- **Languages**: English (`en`), Portuguese (`pt-PT`) — accessible via `https://vgraphiks.pt/` (EN) and `https://vgraphiks.pt/?lang=pt` (PT).

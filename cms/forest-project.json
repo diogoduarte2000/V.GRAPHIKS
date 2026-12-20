@@ -1,0 +1,35 @@
+{
+  "_id": "project-forest",
+  "_type": "project",
+  "title": "FOREST — Arquitetura com raízes",
+  "slug": {
+    "_type": "slug",
+    "current": "forest"
+  },
+  "projectType": "website",
+  "clientType": "concept",
+  "category": "Experiência 3D · Arquitetura sustentável",
+  "description": "FOREST é um estúdio fictício de arquitetura e construção consciente. O projeto junta uma identidade editorial, uma floresta interativa em 3D e uma narrativa sobre matéria, lugar e formas de habitar.",
+  "url": "/projects/forest/",
+  "year": 2026,
+  "featured": true,
+  "order": 4,
+  "steps": [
+    "Paisagem modelada em 3D",
+    "Narrativa de matéria e lugar",
+    "Interação e adaptação ao ecrã"
+  ],
+  "lead": "Uma presença digital que começa por habitar a paisagem.",
+  "challenge": "Criar uma experiência imersiva com detalhe e personalidade, mantendo a navegação clara e os controlos utilizáveis em diferentes ecrãs.",
+  "approach": "A visita começa numa maquete original: terreno, árvores, casa, deck e interior são gerados em código. O visitante pode rodar a vista, mudar a luz e separar a cobertura e as paredes. A narrativa continua pela paisagem, os materiais e o processo.",
+  "design": "Grafite, sálvia pastel, papel e castanho claro. Tipografia de traço limpo com um contraste serifado, fotografia de floresta e uma visualização arquitetónica criada para o conceito.",
+  "validation": "O protótipo inclui controlos com etiquetas, navegação por teclado nos materiais, diálogos com fecho e regresso ao contexto, um formulário sem envio de dados e uma imagem alternativa quando o dispositivo não suporta WebGL. As animações respeitam a preferência de movimento reduzido.",
+  "outcome": "Um website conceptual completo, com maquete 3D, exploração de materiais, estudos de habitação e contacto demonstrativo. A arquitetura, o estúdio e os estudos são fictícios; não se apresentam obras construídas ou resultados ambientais medidos.",
+  "cover": {
+    "_type": "image",
+    "asset": {
+      "_type": "reference",
+      "_ref": "image-0dae893f7a4e13b959ca8f98f3c61dac469e1324-1536x1024-webp"
+    }
+  }
+}
