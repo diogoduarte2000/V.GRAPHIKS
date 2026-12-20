@@ -98,7 +98,7 @@ const UI_TEXT = {
     testPhotoCta: 'Test on my property photo ↗',
     workflowFooter: 'SOLUTIONS FOR BUSINESSES · WORKFLOWS & TRAINING',
     workflowCta: 'Book a team diagnostic ↗',
-    impactPrefix: 'MEASURED IMPACT:',
+    impactPrefix: 'INTENDED BENEFIT:',
   },
   pt: {
     caseWord: 'Caso de estudo',
@@ -142,7 +142,7 @@ const UI_TEXT = {
     testPhotoCta: 'Testar numa fotografia ↗',
     workflowFooter: 'SOLUÇÕES PARA EMPRESAS · WORKFLOWS & FORMAÇÃO',
     workflowCta: 'Agendar diagnóstico para a equipa ↗',
-    impactPrefix: 'IMPACTO MEDIDO:',
+    impactPrefix: 'BENEFÍCIO PRETENDIDO:',
   },
 }
 
@@ -228,15 +228,15 @@ const casesPt = {
   },
   'kairos-ops': {
     title: 'KAIROS OPS',
-    category: 'Formação IA & Workflows · Empresas',
+    category: 'Consultoria IA & Automação · Empresas',
     year: '2026',
-    lead: 'Ensinar equipas a usar IA e transformar rotinas em workflows automáticos.',
+    lead: 'Inteligência em ação. Menos trabalho repetitivo, mais tempo para decisões importantes.',
     intro: 'KAIROS OPS é um programa prático de consultoria e implementação para empresas: formamos equipas por departamento e desenhamos workflows ligados a email, CRM, propostas e documentação interna.',
     challenge: 'Muitas empresas experimentam ferramentas soltas sem método: cada pessoa usa prompts diferentes, há dúvidas sobre privacidade de dados e os processos manuais continuam iguais.',
     approach: 'Começamos por mapear tarefas repetitivas, damos formação prática aplicada aos casos reais da empresa e construímos workflows com aprovação humana e métricas claras.',
-    design: 'Azul cobalto, creme editorial e amarelo de destaque. Diagramas de fluxo simples e interativos permitem perceber rapidamente o que entra, o que a IA executa e o que chega pronto à equipa.',
-    validation: 'Validámos os 3 workflows com dados reais de operação (triagem de leads, minutas de propostas e formação por área), garantindo revisão humana antes de qualquer envio ao cliente.',
-    outcome: 'Equipas autónomas em 3 semanas com playbook interno de prompts e workflows em produção que poupam dezenas de horas mensais em tarefas administrativas.',
+    design: 'Azul-noite, cobalto e luz fria. Uma ilustração 3D de módulos interligados traduz a orquestração de IA. Os diagramas mostram entradas, agentes, revisão humana e resultados.',
+    validation: 'Os três cenários interativos mostram o funcionamento previsto da triagem de leads, criação de propostas e formação de equipas. A implementação real é validada com os dados e regras da empresa, incluindo revisão humana antes de envios externos.',
+    outcome: 'Um serviço adaptado a cada negócio: diagnóstico, formação aplicada, biblioteca de prompts e implementação de fluxos com supervisão humana. Os exemplos desta página são ilustrativos; os resultados dependem do processo e são medidos depois da implementação.',
     siteUrl: '/#contact',
     theme: 'kairos-ops',
     steps: ['Formação prática por departamento', 'Playbook de prompts e governança', 'Workflows ligados a CRM, email e docs'],
@@ -325,15 +325,15 @@ const casesEn = {
   },
   'kairos-ops': {
     title: 'KAIROS OPS',
-    category: 'AI Training & Workflows · Business',
+    category: 'AI Consulting & Automation · Business',
     year: '2026',
-    lead: 'Teaching teams how to use AI and turning routines into automated workflows.',
+    lead: 'Intelligence at work. Less repetitive work, more time for important decisions.',
     intro: 'KAIROS OPS is a practical consulting and implementation program for companies: hands-on department training paired with custom AI workflows connected to email, CRM, proposals, and internal docs.',
     challenge: 'Most companies experiment with scattered AI tools without structure — everyone writes ad-hoc prompts, privacy rules are unclear, and manual bottlenecks remain.',
     approach: 'We map repetitive bottlenecks first, train teams on their real daily tasks, and deploy automated workflows with human-in-the-loop approval and clear metrics.',
-    design: 'Cobalt blue, warm cream, and yellow accents. Interactive flow diagrams make it effortless to see every trigger, AI processing step, and business output.',
-    validation: 'Tested 3 core business workflows (lead triage, proposal drafting, and department training) ensuring human review before any external send.',
-    outcome: 'Self-sufficient teams in 3 weeks with a company prompt playbook and live workflows saving dozens of hours every month.',
+    design: 'Midnight navy, cobalt and cool light. A 3D illustration of connected modules expresses AI orchestration. Interactive diagrams make inputs, agents, human review and outputs clear.',
+    validation: 'Three interactive scenarios illustrate lead triage, proposal drafting and team training. Real implementations are validated against company data and rules, with human approval before external sends.',
+    outcome: 'A service tailored to each business: process audit, practical training, a shared prompt playbook and workflow implementation with human oversight. The examples on this page are illustrative; real outcomes are measured after implementation.',
     siteUrl: '/#contact',
     theme: 'kairos-ops',
     steps: ['Department-level hands-on training', 'Prompt playbook & governance', 'Live workflows for CRM, email & docs'],
@@ -425,7 +425,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '01 · Lead Triage & CRM',
       address: 'ai-workflow://kairos-ops/01-lead-triage-crm',
       summary: 'Inbound emails and form inquiries are classified automatically and synced to the CRM with a ready-to-review draft.',
-      impact: '-68% first-response time',
+      impact: 'Faster response preparation with human approval',
       nodes: [
         { step: 'TRIGGER', title: 'Email / WhatsApp / Form', detail: 'Captures incoming client inquiry or sales lead.' },
         { step: 'AI AGENT', title: 'Classify + Context', detail: 'Extracts intent, urgency, and checks past records.' },
@@ -436,7 +436,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '02 · Proposals & Docs',
       address: 'ai-workflow://kairos-ops/02-proposals-rag',
       summary: 'From meeting notes or client RFPs, the workflow builds a structured proposal aligned with company pricing and templates.',
-      impact: 'From 3h down to 15 min per proposal',
+      impact: 'Less manual drafting and more consistent proposals',
       nodes: [
         { step: 'INPUT', title: 'Meeting Notes / PDF', detail: 'Transcript or client brief uploaded to shared folder.' },
         { step: 'RAG BASE', title: 'Pricing & Case History', detail: 'Retrieves approved services and relevant references.' },
@@ -447,7 +447,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '03 · Team Training',
       address: 'ai-workflow://kairos-ops/03-team-training',
       summary: 'Hands-on training per department so sales, marketing, and operations use AI daily with clear data rules.',
-      impact: 'Self-sufficient team in 3 weeks',
+      impact: 'A repeatable, responsible AI adoption process',
       nodes: [
         { step: 'WEEK 1', title: 'Audit & Workshops', detail: 'Live sessions using each team’s real daily tasks.' },
         { step: 'WEEK 2', title: 'Prompt Playbook', detail: 'Shared templates for emails, reports, summaries, and copy.' },
@@ -460,7 +460,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '01 · Triagem & CRM',
       address: 'ai-workflow://kairos-ops/01-triagem-crm',
       summary: 'Pedidos recebidos por email ou formulário são classificados automaticamente e chegam ao CRM com rascunho pronto.',
-      impact: '-68% tempo de primeira resposta',
+      impact: 'Preparação de respostas mais rápida, com aprovação humana',
       nodes: [
         { step: 'GATILHO', title: 'Email / WhatsApp / Form', detail: 'Recebe pedido de cliente ou lead comercial.' },
         { step: 'AGENTE IA', title: 'Classificação + Contexto', detail: 'Extrai dados, identifica urgência e consulta histórico.' },
@@ -471,7 +471,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '02 · Propostas & Docs',
       address: 'ai-workflow://kairos-ops/02-propostas-rag',
       summary: 'A partir de notas de reunião ou cadernos de encargos, o fluxo gera uma proposta estruturada segundo os modelos da empresa.',
-      impact: 'De 3h para 15 min por proposta',
+      impact: 'Menos trabalho manual e propostas mais consistentes',
       nodes: [
         { step: 'ENTRADA', title: 'Notas de Reunião / PDF', detail: 'Transcrição ou documento do cliente carregado na pasta.' },
         { step: 'BASE RAG', title: 'Preçário & Casos Internos', detail: 'Pesquisa serviços aprovados e referências relevantes.' },
@@ -482,7 +482,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
       tab: '03 · Formação de Equipas',
       address: 'ai-workflow://kairos-ops/03-formacao-equipas',
       summary: 'Capacitação prática por departamento para que vendas, marketing e operações saibam usar IA com segurança no dia a dia.',
-      impact: 'Equipa autónoma em 3 semanas',
+      impact: 'Adoção de IA consistente e responsável',
       nodes: [
         { step: 'SEMANA 1', title: 'Diagnóstico & Workshops', detail: 'Sessões práticas com casos reais de cada equipa.' },
         { step: 'SEMANA 2', title: 'Biblioteca de Prompts', detail: 'Guias prontos para emails, relatórios, atas e conteúdos.' },
@@ -492,7 +492,7 @@ const KAIROS_WORKFLOWS_BY_LANG = {
   ],
 }
 
-const projectOrder = ['lexora', 'forma', 'volta', 'mussulanda', 'forest', 'overseas', 'lisboa-living', 'kairos-ops']
+const projectOrder = ['mussulanda', 'forest', 'lexora', 'forma', 'volta', 'lisboa-living', 'kairos-ops', 'overseas']
 let currentLang = setLang(getLang())
 let currentProjectKey = document.body.dataset.project
 let cmsOverrides = {}
@@ -692,18 +692,23 @@ function workflowPreview(position) {
 
   const tabs = element('div', 'case-example-tabs')
   tabs.setAttribute('role', 'tablist')
+  tabs.setAttribute('aria-label', currentLang === 'pt' ? 'Exemplos de workflows IA' : 'AI workflow examples')
 
   const viewport = element('div', 'preview-viewport workflow-viewport')
+  viewport.id = `kairos-panel-${position}`
+  viewport.setAttribute('role', 'tabpanel')
+  const demoLabel = element('span', 'workflow-demo-label', currentLang === 'pt' ? 'EXEMPLO DEMONSTRATIVO' : 'ILLUSTRATIVE SCENARIO')
   const stage = element('div', 'workflow-stage')
   const summaryEl = element('p', 'workflow-summary')
   const gridEl = element('div', 'workflow-nodes')
   const impactEl = element('div', 'workflow-impact')
-  stage.append(summaryEl, gridEl, impactEl)
+  stage.append(demoLabel, summaryEl, gridEl, impactEl)
   viewport.append(stage)
   browser.append(chrome, tabs, viewport)
 
   const selectWorkflow = index => {
     const wf = workflows[index]
+    viewport.setAttribute('aria-labelledby', `kairos-tab-${position}-${index}`)
     addressEl.textContent = wf.address
     summaryEl.textContent = wf.summary
     impactEl.textContent = `${ui.impactPrefix} ${wf.impact}`
@@ -716,14 +721,28 @@ function workflowPreview(position) {
       const active = i === index
       btn.classList.toggle('is-active', active)
       btn.setAttribute('aria-selected', String(active))
+      btn.tabIndex = active ? 0 : -1
     })
   }
 
   workflows.forEach((wf, index) => {
     const btn = element('button', 'case-example-tab', wf.tab)
     btn.type = 'button'
-    btn.role = 'tab'
+    btn.setAttribute('role', 'tab')
+    btn.id = `kairos-tab-${position}-${index}`
+    btn.setAttribute('aria-controls', viewport.id)
     btn.addEventListener('click', () => selectWorkflow(index))
+    btn.addEventListener('keydown', event => {
+      let next
+      if (event.key === 'ArrowRight') next = (index + 1) % workflows.length
+      else if (event.key === 'ArrowLeft') next = (index - 1 + workflows.length) % workflows.length
+      else if (event.key === 'Home') next = 0
+      else if (event.key === 'End') next = workflows.length - 1
+      else return
+      event.preventDefault()
+      selectWorkflow(next)
+      tabs.children[next].focus()
+    })
     tabs.append(btn)
   })
   selectWorkflow(startIndex)

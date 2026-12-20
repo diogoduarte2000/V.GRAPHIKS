@@ -56,3 +56,18 @@ html{overflow-x:hidden}.case-hero h1{outline:none}html[data-case-slide="left"]::
 .theme-overseas .case-hero h1 { font-weight: 700; font-size: clamp(48px, 12.6vw, 195px); letter-spacing: -.075em; }
 .theme-overseas .case-hero h1:focus-visible { outline-color: #c53b22; }
 @media(max-width:700px){.theme-overseas .case-hero h1{font-size:clamp(44px,13.2vw,88px)}}
+
+/* KAIROS OPS — AI service orchestration, with explicit illustrative scenarios. */
+.theme-kairos-ops { --bg: #f0f3f9; --ink: #0c152c; --muted: #465575; --line: #b8c5dd; --accent: #244ed1; --panel: #e3eaf8; }
+.theme-kairos-ops .workflow-viewport { background: #0b122c!important; position: relative; isolation: isolate; }
+.theme-kairos-ops .workflow-viewport::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #0b122cf5 0%, #0b122cd9 46%, #0b122c7d 100%), url('/images/kairos-ai-orchestration.webp') right 35% / auto 150% no-repeat; z-index: -1; }
+.theme-kairos-ops .workflow-demo-label { width: fit-content; color: #c3d6ff; font-size: 11px; font-weight: 700; letter-spacing: .1em; }
+.theme-kairos-ops .workflow-summary { color: #f5f7ff; max-width: 58ch; }
+.theme-kairos-ops .workflow-node { position: relative; border-color: #9ab6ff55; background: #14213beb; padding: clamp(15px,2vw,25px); border-radius: 6px; min-height: 155px; }
+.theme-kairos-ops .workflow-node.is-accent { background: #183590f5; border-color: #7c9cff; }
+.theme-kairos-ops .workflow-node-step { color: #d3e2ff; }
+.theme-kairos-ops .workflow-node strong { color: white; }
+.theme-kairos-ops .workflow-impact { line-height: 1.5; color: #d6e2ff; letter-spacing: .04em; font-size: 12px; }
+.theme-kairos-ops .case-example-tab:focus-visible { outline: 2px solid #244ed1; outline-offset: -3px; }
+@media (min-width:701px) { .theme-kairos-ops .workflow-nodes { gap: 22px; } .theme-kairos-ops .workflow-node:not(:last-child)::after { content: '›'; position: absolute; right: -17px; top: 50%; transform: translateY(-50%); color: #93afff; font-size: 22px; line-height: 1; } }
+@media (max-width:700px) { .theme-kairos-ops .workflow-viewport::before { background-size: auto, 100% auto; background-position: center, center top; } .theme-kairos-ops .workflow-node { min-height: 0; } }

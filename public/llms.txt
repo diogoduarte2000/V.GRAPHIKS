@@ -20,7 +20,7 @@
 - [OVERSEAS — Global Freight](https://vgraphiks.pt/projects/overseas/case-study/): International freight website concept with an interactive 3D fleet, world route map and local quote planning.
 - [Mussulanda — Brand Symbol & Logo](https://vgraphiks.pt/projects/mussulanda/case-study/): Real client logo design for a maritime tour brand in Luanda.
 - [LISBOA LIVING — Real Estate Virtual Staging & AI Lighting](https://vgraphiks.pt/projects/lisboa-living/case-study/): Interactive pixel-aligned Before/After real estate AI showcase (living room virtual staging, bedroom renovation cleanup, and overcast-to-golden-hour facade relighting).
-- [KAIROS OPS — Corporate AI Training & Business Workflows](https://vgraphiks.pt/projects/kairos-ops/case-study/): Practical company AI adoption program covering lead triage + CRM sync, RAG proposal drafting, and 3-week department enablement.
+- [KAIROS OPS — AI Consulting & Automation](https://vgraphiks.pt/projects/kairos-ops/case-study/): Practical AI consulting and team training with illustrative scenarios for lead triage, CRM sync, and RAG-assisted proposal drafting.
 - [FOREST — Rooted Architecture 3D Experience](https://vgraphiks.pt/projects/forest/case-study/): Interactive WebGL timber cabin and sustainable architecture concept.
 - [LEXORA — Corporate Law Digital Identity](https://vgraphiks.pt/projects/lexora/case-study/): Editorial website concept for a Portuguese corporate law firm.
 - [FORMA — Luxury Architecture & Construction](https://vgraphiks.pt/projects/forma/case-study/): Industrial-luxury architecture studio identity and website.
